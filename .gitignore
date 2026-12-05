@@ -3,6 +3,8 @@ course-pilot-data/
 **/course-state.md
 **/_总览.md
 **/_规则覆盖.md
+**/personal_rules.md
+!references/personal_rules.md
 .dsh-meow/
 .env
 .env.*
